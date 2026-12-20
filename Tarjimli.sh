@@ -1,5 +1,5 @@
 #!/bin/sh
-###wget --no-check-certificate -O - https://github.com/emilnabil/download-plugins/raw/refs/heads/main/Tarjimli/Tarjimli.sh | /bin/sh
+###wget --no-check-certificate -O - https://github.com/tarek1902/Tarjimli/raw/refs/heads/main/Tarjimli.sh | /bin/sh
 ###################
 
 echo "install Tarjimli"
@@ -9,7 +9,7 @@ cd /tmp || exit 1
 
 rm -f /tmp/Tarjimli.tar.gz
 
-curl -k -L --fail -o /tmp/Tarjimli.tar.gz "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/Tarjimli/Tarjimli.tar.gz"
+curl -k -L --fail -o /tmp/Tarjimli.tar.gz "https://github.com/tarek1902/Tarjimli/raw/refs/heads/main/Tarjimli.tar.gz"
 
 if [ $? -ne 0 ] || [ ! -s /tmp/Tarjimli.tar.gz ]; then
     echo "ERROR: Download failed!"
@@ -35,7 +35,7 @@ sleep 1
 cd / || cd
 rm -f /tmp/Tarjimli.tar.gz
 
-echo " UPLOADED BY EMIL_NABIL"
+echo " UPLOADED BY TAREK-HANFY"
 sleep 4
 echo ""
 echo ""
